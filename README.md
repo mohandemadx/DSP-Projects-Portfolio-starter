@@ -31,14 +31,7 @@ Created as part of my journey as a **Systems & Biomedical Engineer**, this portf
 DSP-Projects-Portfolio/
 ├── README.md
 ├── LICENSE
-├── .gitignore
-└── projects/
-    ├── multi-channel-icu-monitor.md
-    ├── fourier-image-processing.md
-    ├── voice-lock-svm.md
-    ├── signal-equalizer.md
-    ├── zero-pole-digital-filter.md
-    └── sampling-theory-studio.md
+└── .gitignore
 ```
 
 ## About
