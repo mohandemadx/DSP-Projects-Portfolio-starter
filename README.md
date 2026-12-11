@@ -58,11 +58,3 @@ Systems & Biomedical Engineering
 GitHub: [@mohandemadx](https://github.com/mohandemadx)
 
 ---
-
-## Before publishing
-
-- [ ] Confirm that each linked repository is public and that you have permission to feature it.
-- [ ] Add one or two screenshots or short demonstrations for each project.
-- [ ] Complete each project page using the project-specific template.
-- [ ] Add setup instructions and dependency lists based on the actual code.
-- [ ] Add a license only after choosing terms that are compatible with the original repositories.
